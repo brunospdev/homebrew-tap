@@ -1,6 +1,6 @@
 cask "otto" do
-  version "1.0.0"
-  sha256 "aa071aef311c6533d450b668e77716b090a95d37b914745fe06905b5d752acbe"
+  version "1.1.0"
+  sha256 "645706a4de7e7919592ecfe7aa7d1f4bb72ce5de2755b5756111f21568fbbe38"
 
   url "https://github.com/brunospdev/otto/releases/download/v#{version}/Otto.zip"
   name "Otto"

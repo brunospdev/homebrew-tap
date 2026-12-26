@@ -7,7 +7,7 @@ cask "otto" do
   desc "Lightweight native macOS menu bar utility to stop lingering background processes"
   homepage "https://github.com/brunospdev/otto"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Otto.app"
 
